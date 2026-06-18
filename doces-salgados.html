@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doces e Salgados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <h1>Tortas Camila</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tortas-bolos.html">Tortas e Bolos</a></li>
+      <li><a href="doces-salgados.html">Doces e Salgados</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+  <h2>Doces e Salgados</h2>
+  <div class="imagems">
+    <div class="imagem"><img src="img/images (3).jfif" alt="Doces"><h3>Brigadeiros</h3><p>Doces para festas.</p></div>
+    <div class="imagem"><img src="img/images (1).jfif" alt="Salgados"><h3>Salgados</h3><p>Pastel assado de frango.</p></div>
+    <div class="imagem"><img src="img/images (2).jfif" alt="Macarons"><h3>Salgados</h3><p>Risoles de frango.</p></div>
+  </div>
+
+  <form action="#" method="post">
+    <h3>Pedido simples</h3>
+    <div class="form-grid">
+      <div class="form-group"><label for="nome2">Nome</label><input id="nome2" type="text" required></div>
+      <div class="form-group"><label for="email2">Email</label><input id="email2" type="email" required></div>
+      <div class="form-group full">
+        <fieldset>
+          <legend>Itens desejados</legend>
+          <div class="options">
+            <label><input type="checkbox"> Negrinho</label>
+            <label><input type="checkbox"> branquinho</label>
+            <label><input type="checkbox"> risoles</label>
+            <label><input type="checkbox"> pastel</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="form-group full"><label for="obs2">Observações</label><textarea id="obs2"></textarea></div>
+    </div>
+    <div class="button-group">
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpar</button>
+    </div>
+  </form>
+</main>
+<footer><p>Tortas Camila - Confeitaria Artesanal</p></footer>
+</body>
+</html>

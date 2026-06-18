@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <h1>Tortas Camila</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tortas-bolos.html">Tortas e Bolos</a></li>
+      <li><a href="doces-salgados.html">Doces e Salgados</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+  <h2>Área do Cliente</h2>
+
+  <section class="auth-grid">
+    <div class="login-box">
+      <h3>Login</h3>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="usuario">Email</label>
+          <input id="usuario" type="email" required>
+        </div>
+        <div class="form-group">
+          <label for="senha">Senha</label>
+          <input id="senha" type="password" required>
+        </div>
+        <div class="form-group">
+          <label><input type="checkbox"> Lembrar meus dados</label>
+        </div>
+        <div class="button-group">
+          <button type="submit">Entrar</button>
+          <button type="reset">Limpar</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="login-box">
+      <h3>Cadastro</h3>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="cad-nome">Nome</label>
+          <input id="cad-nome" type="text" required>
+        </div>
+        <div class="form-group">
+          <label for="cad-email">Email</label>
+          <input id="cad-email" type="email" required>
+        </div>
+        <div class="form-group">
+          <label for="cad-senha">Senha</label>
+          <input id="cad-senha" type="password" required>
+        </div>
+        <div class="form-group">
+          <label for="cad-senha2">Confirmar senha</label>
+          <input id="cad-senha2" type="password" required>
+        </div>
+        <div class="form-group">
+          <label><input type="checkbox" required> Aceito os termos</label>
+        </div>
+        <div class="button-group">
+          <button type="submit">Cadastrar</button>
+          <button type="reset">Limpar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><p>Tortas Camila - Confeitaria Artesanal</p></footer>
+</body>
+</html>

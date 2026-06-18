@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tortas e Bolos</title>
+<link rel="stylesheet" href="resetCSS.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <h1>Tortas Camila</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tortas-bolos.html">Tortas e Bolos</a></li>
+      <li><a href="doces-salgados.html">Doces e Salgados</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+  <h2>Tortas e Bolos</h2>
+  <div class="imagems">
+    <div class="imagem"><img src="img/Bolo Aniversario decorado.jpeg" alt="Bolo de cenoura"><h3>Bolo de Aniveresario</h3><p>Bolo personalizado com recheio de: <br> Nata com bombom - leite condensado com coco - quatro leites</p></div>
+    <div class="imagem"><img src="img/Bolo com morango.jfif" alt="Torta de morango"><h3>Torta de Morango</h3><p>Com creme e frutas frescas.</p></div>
+    <div class="imagem"><img src="img/images.jfif" alt="Bolo red velvet"><h3>Red Velvet</h3><p>Recheio de cream cheese e frutas vermelhas.</p></div>
+  </div>
+
+  <form action="#" method="post">
+    <h3>Formulário de encomenda</h3>
+    <div class="form-grid">
+      <div class="form-group"><label for="nome">Nome</label><input id="nome" type="text" required></div>
+      <div class="form-group"><label for="telefone">Telefone</label><input id="telefone" type="tel" required></div>
+      <div class="form-group full"><label for="produto">Escolha o produto</label><select id="produto"><option>Bolo</option><option>Torta</option></select></div>
+      <div class="form-group full">
+        <fieldset>
+          <legend>Tamanho em fatias</legend>
+          <div class="options">
+            <label><input type="radio" name="tam"> 15 </label>
+            <label><input type="radio" name="tam"> 20 </label>
+            <label><input type="radio" name="tam"> 30</label>
+            <label><input type="radio" name="tam"> 50</label>
+            <label><input type="radio" name="tam"> 100</label>
+            <label><input type="radio" name="tam"> 200</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="form-group full"><label for="mensagem">Observações</label><textarea id="mensagem"></textarea></div>
+    </div>
+    <div class="button-group">
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpar</button>
+    </div>
+  </form>
+</main>
+<footer><p>Tortas Camila - Confeitaria Artesanal</p></footer>
+</body>
+</html>
